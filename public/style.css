@@ -201,3 +201,5 @@ body.menu-open .menu-btn span:nth-child(3){top:19px;transform:rotate(-45deg)}
 
 .logo-img{height:30px;width:auto;display:block}
 .hero-logo img{width:clamp(220px,30vw,360px)}
+
+@media(max-width:480px){.logo-img{height:22px}}
