@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ja" data-title-ko="개인정보 처리방침|증류좌" data-desc-ko="본 사이트에서의 개인정보 취급(취득 정보, 이용 목적, 제3자 제공, 외부 서비스, 보존 기간, 청구 창구)에 관한 방침입니다." data-title-en="Privacy policy | JORYUZA" data-desc-en="Policy on the handling of personal information on this site: information collected, purposes, third-party provision, external services, retention and how to make requests.">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-0YV69SR809"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-0YV69SR809');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>プライバシーポリシー|蒸留座</title>
+<meta name="claude:search" content="ウイスキー系クリエイターのホームページのプライバシーポリシー。取得する情報、利用目的、第三者提供、外部サービス、保存期間、請求の窓口を並べたページ。日本語・韓国語・英語の切り替え付き。">
+<meta name="description" content="当サイトにおける個人情報の取り扱い(取得する情報、利用目的、第三者提供、外部サービス、保存期間、請求の窓口)についての方針です。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Noto+Sans+JP:wght@400;700;900&family=Noto+Sans+KR:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- 年齢確認ゲート:初回訪問時に表示。「はい」を押すと、そのブラウザでは次回から出ない -->
+<div id="age-gate" class="age-gate" role="dialog" aria-modal="true" aria-labelledby="age-title" hidden>
+  <div class="age-box">
+    <p class="age-eyebrow">AGE CHECK</p>
+    <h2 id="age-title" class="age-title" data-ko="20세 이상이십니까?" data-en="Are you 20 or older?">20歳以上ですか?</h2>
+    <p class="age-text" data-ko="이 사이트는 위스키에 관한 정보를 다루며, 20세 이상을 위한 사이트입니다. 일본에서는 20세 미만의 음주가 법률로 금지되어 있습니다." data-en="This site covers whisky and is intended for adults aged 20 and over. Drinking under 20 is prohibited by law in Japan.">このサイトはウイスキーに関する情報を扱う、20歳以上の方向けのサイトです。20歳未満の飲酒は法律で禁止されています。</p>
+    <div class="age-actions">
+      <button type="button" id="age-yes" class="btn" data-ko="예, 20세 이상입니다" data-en="Yes, I am 20 or older">はい、20歳以上です</button>
+      <button type="button" id="age-no" class="btn ghost" data-ko="아니요" data-en="No">いいえ</button>
+    </div>
+    <p id="age-denied" class="age-denied" data-ko="20세 미만은 이 사이트를 이용하실 수 없습니다. 술은 20세가 된 후에." data-en="This site is not available to visitors under 20. Drink only when you are of legal age." hidden>20歳未満の方は、このサイトをご覧いただけません。お酒は20歳になってから。</p>
+    <div class="age-lang"><span class="lang" role="group" aria-label="Language"><button type="button" data-lang="ja" class="on">日本語</button><button type="button" data-lang="ko">한국어</button><button type="button" data-lang="en">EN</button></span></div>
+  </div>
+</div>
+
+
+<div class="age-bar" data-ko="술은 20세가 된 후에. 일본에서는 20세 미만의 음주가 법률로 금지되어 있습니다. 본 사이트는 20세 이상을 위한 정보를 포함합니다." data-en="Drink only when you are of legal age. Drinking under 20 is prohibited by law in Japan. This site contains information intended for adults aged 20 and over.">お酒は20歳になってから。20歳未満の飲酒は法律で禁止されています。当サイトは20歳以上の方向けの情報を含みます。</div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="logo" href="index.html"><span class="nm" data-ko="증류좌" data-en="JORYUZA">蒸留座</span></a>
+    <nav>
+      <a href="index.html#latest" data-ko="새 기사" data-en="Latest">新着記事</a>
+      <a href="index.html#genres" data-ko="장르" data-en="Genres">ジャンル</a>
+      <a href="distilleries.html" data-ko="방문한 증류소" data-en="Distilleries">訪問した蒸留所</a>
+      <a href="members.html" data-ko="좌원 소개" data-en="Members">座員紹介</a>
+      <a href="index.html#business" data-ko="기업 담당자분께" data-en="For business">企業の方へ</a>
+      <a href="index.html#contact" data-ko="문의" data-en="Contact">お問い合わせ</a>
+      <span class="lang" role="group" aria-label="Language"><button type="button" data-lang="ja" class="on">日本語</button><button type="button" data-lang="ko">한국어</button><button type="button" data-lang="en">EN</button></span>
+    </nav>
+    <span class="lang lang-m" role="group" aria-label="Language"><button type="button" data-lang="ja" class="on">日本語</button><button type="button" data-lang="ko">한국어</button><button type="button" data-lang="en">EN</button></span>
+    <button type="button" class="menu-btn" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="top" class="subpage">
+<section>
+  <div class="wrap legal">
+    <p class="idx">PRIVACY POLICY</p>
+    <h1 class="h1">PRIVACY POLICY</h1>
+    <p class="sub" data-ko="개인정보 처리방침(개인정보 취급)" data-en="Privacy policy (handling of personal information)">プライバシーポリシー(個人情報の取り扱い)</p>
+    <p data-ko="본 사이트의 운영자(이하 “운영자”)는 사이트에서 받는 개인정보를 다음 방침에 따라 취급합니다." data-en="The operator of this site (the “Operator”) handles personal information received through this site according to the following policy.">当サイトの運営者(以下「運営者」)は、当サイトでお預かりする個人情報を、次の方針で取り扱います。</p>
+    <h2 class="t2"><span data-ko="1. 취득하는 정보" data-en="1. Information we collect">1. 取得する情報</span></h2>
+    <div class="card"><p data-ko="문의 폼에 입력하신 회사·단체명, 담당자명, 이메일, 회사·상품의 웹사이트 URL, 의뢰 내용, 예산·시기 등의 정보입니다. 접속 분석을 통해 열람 기록(쿠키 등)도 취득합니다. 20세 미만의 분은 폼을 이용하지 마세요." data-en="Information you enter in the contact form: company or organization name, contact name, email address, company or product website URL, request details, budget and timing. Through access analytics, browsing history (such as cookies) is also collected. Visitors under 20 should not use the form.">お問い合わせフォームに入力いただく、会社・団体名、ご担当者名、メールアドレス、会社・商品のWebサイトURL、ご依頼内容、ご予算・時期などの情報です。アクセス解析により、閲覧の履歴(Cookieなど)も取得します。20歳未満の方は、フォームを利用しないでください。</p></div>
+    <h2 class="t2"><span data-ko="2. 이용 목적" data-en="2. Purposes of use">2. 利用目的</span></h2>
+    <div class="card"><ul class="check"><li data-ko="문의에 대한 답변·연락" data-en="Replying to and contacting you about your inquiry">お問い合わせへの返信・ご連絡</li><li data-ko="견적, 협의, 업무 수행" data-en="Quotes, meetings and carrying out the work">お見積もり、打ち合わせ、業務の遂行</li><li data-ko="사이트 개선을 위한 통계(개인을 특정하지 않는 형태)" data-en="Statistics for improving the site (in a form that does not identify individuals)">サイト改善のための統計(個人を特定しない形)</li></ul></div>
+    <h2 class="t2"><span data-ko="3. 제3자 제공" data-en="3. Provision to third parties">3. 第三者への提供</span></h2>
+    <div class="card"><p data-ko="법령에 근거한 경우를 제외하고, 본인의 동의 없이 개인정보를 제3자에게 제공하지 않습니다." data-en="Except where required by law, personal information is not provided to third parties without your consent.">法令に基づく場合を除き、ご本人の同意なく、個人情報を第三者に提供しません。</p></div>
+    <h2 class="t2"><span data-ko="4. 외부 서비스·외부 사이트 이용" data-en="4. External services and linked sites">4. 外部サービス・外部サイトの利用</span></h2>
+    <div class="card"><p data-ko="문의 접수에 Google 폼을 이용합니다. 입력 내용은 이 서비스의 서버(국외를 포함할 수 있습니다)에 저장됩니다." data-en="Inquiries are received through Google Forms. What you enter is stored on this service’s servers, which may be located outside Japan.">お問い合わせの受付に、Googleフォームを利用します。入力内容は、このサービスのサーバー(国外を含む場合があります)に保存されます。</p></div>
+    <h2 class="t2"><span data-ko="5. 접속 분석·쿠키" data-en="5. Access analytics and cookies">5. アクセス解析・Cookie</span></h2>
+    <div class="card"><p data-ko="본 사이트는 이용 현황을 파악해 개선하기 위해 Google 애널리틱스(GA4)를 이용하고 있습니다. Google 애널리틱스는 쿠키 등을 사용해 열람 정보를 수집하며, 수집한 정보는 개인을 특정하지 않는 통계로 이용합니다. 쿠키는 사용 중인 브라우저 설정에서 거부할 수 있습니다. 또한 Google이 제공하는 <a href=&quot;https://tools.google.com/dlpage/gaoptout&quot;>Google 애널리틱스 선택 해제 브라우저 부가기능</a>을 사용하면 데이터 수집을 비활성화할 수 있습니다. 또한 본 사이트는 연령 확인과 언어 설정을 기억하기 위해 사용 중인 브라우저에 작은 데이터(로컬 스토리지)를 저장합니다. 개인을 특정하는 정보는 포함되지 않습니다." data-en="To understand how the site is used and to improve it, we use Google Analytics (GA4). Google Analytics uses cookies and similar technologies to collect browsing information, which we use only as statistics that do not identify individuals. You can refuse cookies in your browser settings. You can also disable data collection with the <a href=&quot;https://tools.google.com/dlpage/gaoptout&quot;>Google Analytics Opt-out Browser Add-on</a> provided by Google. This site also stores a small piece of data (local storage) in your browser to remember your age confirmation and language setting. It contains no information that identifies you.">当サイトは、利用状況を把握して改善するために、Googleアナリティクス(GA4)を利用しています。Googleアナリティクスは、Cookieなどを使って閲覧の情報を集めます。集めた情報は、個人を特定しない統計として利用します。Cookieは、お使いのブラウザの設定で拒否できます。また、Googleが提供する<a href="https://tools.google.com/dlpage/gaoptout">Googleアナリティクス オプトアウト アドオン</a>を使うと、データの収集を無効にできます。なお、当サイトは、年齢確認と言語設定の記憶のために、お使いのブラウザに小さなデータ(ローカルストレージ)を保存します。個人を特定する情報は含みません。</p></div>
+    <h2 class="t2"><span data-ko="6. 안전 관리" data-en="6. Security">6. 安全管理</span></h2>
+    <div class="card"><p data-ko="부정 접속이나 유출을 막기 위해, 취득한 정보에 접근할 수 있는 사람을 제한하고 2단계 인증을 사용합니다." data-en="To prevent unauthorized access and leaks, access to collected information is limited to a few people and two-step verification is used.">不正アクセスや漏えいを防ぐため、取得した情報へアクセスできる人を限定し、2段階認証を使用します。</p></div>
+    <h2 class="t2"><span data-ko="7. 보존 기간" data-en="7. Retention period">7. 保存期間</span></h2>
+    <div class="card"><p data-ko="문의 대응이 끝난 후, 필요한 기간이 지난 것부터 순서대로 삭제합니다." data-en="After the handling of your inquiry is finished, information is deleted in order once the necessary period has passed.">お問い合わせへの対応が終わったあと、必要な期間を過ぎたものから順に削除します。</p></div>
+    <h2 class="t2"><span data-ko="8. 공개·정정·삭제 청구" data-en="8. Requests for disclosure, correction or deletion">8. 開示・訂正・削除のご請求</span></h2>
+    <div class="card"><p data-ko="본인의 청구에는 법령에 따라 대응합니다. 연락처: <a href=&quot;mailto:joryuza@gmail.com&quot;>joryuza@gmail.com</a>" data-en="Requests from the individual concerned are handled in accordance with the law. Contact: <a href=&quot;mailto:joryuza@gmail.com&quot;>joryuza@gmail.com</a>">ご本人からのご請求には、法令に従って対応します。ご連絡先:<a href="mailto:joryuza@gmail.com">joryuza@gmail.com</a></p></div>
+    <h2 class="t2"><span data-ko="9. 개정" data-en="9. Changes to this policy">9. 改定</span></h2>
+    <div class="card"><p data-ko="필요에 따라 이 방침을 개정합니다. 개정 후에는 이 페이지에 게재합니다." data-en="This policy may be revised as needed. Revised versions will be posted on this page.">必要に応じて、この方針を改定します。改定後は、このページに掲載します。</p></div>
+    <p class="note"><span data-ko="제정일: 2026년 12월 10일" data-en="Established: December 10, 2026">制定日:2026年12月10日</span></p>
+    <p style="margin-top:28px"><a data-ko="HP 첫 화면으로 돌아가기" data-en="Back to the home page" href="index.html">HPのトップへ戻る</a></p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="age" data-ko="술은 20세가 된 후에. 일본에서는 20세 미만의 음주가 법률로 금지되어 있습니다. 음주운전은 절대 하지 마세요." data-en="Drink only when you are of legal age. Drinking under 20 is prohibited by law in Japan. Never drink and drive.">お酒は20歳になってから。20歳未満の飲酒は法律で禁止されています。飲酒運転は絶対にやめましょう。</div>
+    <div class="fcols"><div><h4 data-ko="GENRES" data-en="GENRES">GENRES</h4><a href="index.html#genres" data-ko="증류소 방문기" data-en="Distillery visits">蒸留所訪問記</a><a href="index.html#genres" data-ko="비교 시음·리뷰" data-en="Tastings & reviews">飲み比べ・レビュー</a><a href="index.html#genres" data-ko="뉴스·신착 정보" data-en="News">ニュース・新着情報</a><a href="index.html#genres" data-ko="처음 위스키" data-en="Whisky basics">はじめてのウイスキー</a></div><div><h4 data-ko="증류좌" data-en="JORYUZA">蒸留座</h4><a href="index.html" data-ko="홈" data-en="Home">ホーム</a><a href="index.html#about" data-ko="증류좌 소개" data-en="About">蒸留座について</a><a href="members.html" data-ko="좌원 소개" data-en="Members">座員紹介</a><a href="distilleries.html" data-ko="방문한 증류소" data-en="Distilleries visited">訪問した蒸留所</a></div><div><h4 data-ko="기업 담당자분께" data-en="For business">企業の方へ</h4><a href="mediakit.html" data-ko="미디어 키트" data-en="Media kit">メディアキット</a><a href="index.html#menu" data-ko="메뉴와 요금" data-en="Menu & pricing">メニューと料金</a><a href="index.html#policy" data-ko="PR 표기와 광고 게재" data-en="PR disclosure & advertising">PR表記と広告掲載について</a><a href="index.html#contact" data-ko="문의" data-en="Contact">お問い合わせ</a></div><div><h4 data-ko="SNS·약관" data-en="Social & policy">SNS・規約</h4><a href="https://www.instagram.com/joryuza/" target="_blank" rel="noopener">Instagram</a><a href="https://x.com/JORYUZA" target="_blank" rel="noopener">X</a><a href="privacy.html" data-ko="개인정보 처리방침" data-en="Privacy policy">プライバシーポリシー</a></div></div>
+    <p data-ko="© 2026 증류좌 / 본 사이트의 사진·글의 무단 전재 및 이용을 금합니다." data-en="© 2026 JORYUZA / Unauthorized reproduction or use of photos and text on this site is prohibited.">© 2026 蒸留座 / 当サイトの写真・文章の無断転載・利用を禁じます。</p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

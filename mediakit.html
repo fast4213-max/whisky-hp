@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ja" data-title-ko="미디어 키트|증류좌" data-desc-ko="기업·단체 담당자분을 위한 미디어 키트. 프로필, 매체별 수치, 독자 속성, 방문 수·자격, 실적, 메뉴, PR 표기와 음주 배려 방침, 연락처를 한 페이지에 정리했습니다." data-title-en="Media kit | JORYUZA" data-desc-en="A media kit for company and organization representatives: profile, numbers by platform, reader profile, visits and qualifications, results, menu, PR and responsible-drinking policy, and contact details on one page.">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-0YV69SR809"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-0YV69SR809');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>メディアキット|蒸留座</title>
+<meta name="claude:search" content="ウイスキー系クリエイターの企業向けメディアキットのページ。プロフィール、媒体別の数字、読者属性、実績、メニュー、PR表記・飲酒配慮の方針、連絡先を1ページに並べる。ダークグリーンに琥珀の配色で。日本語・韓国語・英語の切り替え付き。印刷用の表示にも対応。">
+<meta name="description" content="企業・団体のご担当者さま向けのメディアキット。プロフィール、媒体別の数字、読者属性、訪問数・資格、実績、メニュー、PR表記と飲酒配慮の方針、連絡先を1ページにまとめています。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Noto+Sans+JP:wght@400;700;900&family=Noto+Sans+KR:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- 年齢確認ゲート:初回訪問時に表示。「はい」を押すと、そのブラウザでは次回から出ない -->
+<div id="age-gate" class="age-gate" role="dialog" aria-modal="true" aria-labelledby="age-title" hidden>
+  <div class="age-box">
+    <p class="age-eyebrow">AGE CHECK</p>
+    <h2 id="age-title" class="age-title" data-ko="20세 이상이십니까?" data-en="Are you 20 or older?">20歳以上ですか?</h2>
+    <p class="age-text" data-ko="이 사이트는 위스키에 관한 정보를 다루며, 20세 이상을 위한 사이트입니다. 일본에서는 20세 미만의 음주가 법률로 금지되어 있습니다." data-en="This site covers whisky and is intended for adults aged 20 and over. Drinking under 20 is prohibited by law in Japan.">このサイトはウイスキーに関する情報を扱う、20歳以上の方向けのサイトです。20歳未満の飲酒は法律で禁止されています。</p>
+    <div class="age-actions">
+      <button type="button" id="age-yes" class="btn" data-ko="예, 20세 이상입니다" data-en="Yes, I am 20 or older">はい、20歳以上です</button>
+      <button type="button" id="age-no" class="btn ghost" data-ko="아니요" data-en="No">いいえ</button>
+    </div>
+    <p id="age-denied" class="age-denied" data-ko="20세 미만은 이 사이트를 이용하실 수 없습니다. 술은 20세가 된 후에." data-en="This site is not available to visitors under 20. Drink only when you are of legal age." hidden>20歳未満の方は、このサイトをご覧いただけません。お酒は20歳になってから。</p>
+    <div class="age-lang"><span class="lang" role="group" aria-label="Language"><button type="button" data-lang="ja" class="on">日本語</button><button type="button" data-lang="ko">한국어</button><button type="button" data-lang="en">EN</button></span></div>
+  </div>
+</div>
+
+
+<div class="age-bar" data-ko="술은 20세가 된 후에. 일본에서는 20세 미만의 음주가 법률로 금지되어 있습니다. 본 사이트는 20세 이상을 위한 정보를 포함합니다." data-en="Drink only when you are of legal age. Drinking under 20 is prohibited by law in Japan. This site contains information intended for adults aged 20 and over.">お酒は20歳になってから。20歳未満の飲酒は法律で禁止されています。当サイトは20歳以上の方向けの情報を含みます。</div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="logo" href="index.html"><span class="nm" data-ko="증류좌" data-en="JORYUZA">蒸留座</span></a>
+    <nav>
+      <a href="index.html#latest" data-ko="새 기사" data-en="Latest">新着記事</a>
+      <a href="index.html#genres" data-ko="장르" data-en="Genres">ジャンル</a>
+      <a href="distilleries.html" data-ko="방문한 증류소" data-en="Distilleries">訪問した蒸留所</a>
+      <a href="members.html" data-ko="좌원 소개" data-en="Members">座員紹介</a>
+      <a href="index.html#business" data-ko="기업 담당자분께" data-en="For business">企業の方へ</a>
+      <a href="index.html#contact" data-ko="문의" data-en="Contact">お問い合わせ</a>
+      <span class="lang" role="group" aria-label="Language"><button type="button" data-lang="ja" class="on">日本語</button><button type="button" data-lang="ko">한국어</button><button type="button" data-lang="en">EN</button></span>
+    </nav>
+    <span class="lang lang-m" role="group" aria-label="Language"><button type="button" data-lang="ja" class="on">日本語</button><button type="button" data-lang="ko">한국어</button><button type="button" data-lang="en">EN</button></span>
+    <button type="button" class="menu-btn" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="top" class="subpage">
+<section>
+  <div class="wrap">
+    <p class="idx">MEDIA KIT</p>
+    <h1 class="h1">MEDIA KIT</h1>
+    <p class="sub" data-ko="기업·단체 담당자분을 위한 자료입니다" data-en="For company and organization representatives">企業・団体のご担当者さま向けの資料です</p>
+
+    <h2 class="t2">01 PROFILE</h2>
+    <div class="card">
+      <h3 data-ko="증류좌(20대)" data-en="JORYUZA (in their 20s)">蒸留座(20代)</h3>
+      <p data-ko="전국의 크래프트 증류소를 직접 찾아가 사진과 지도, 데이터로 기록하는 위스키 크리에이터입니다. 크래프트 증류소와 차세대 위스키 팬을 잇는 기록 미디어로서 Instagram·Threads·X·LINE 공식 계정에서 소개하고 있습니다. 얼굴은 공개하지 않고 일러스트 아바타로 활동합니다." data-en="A whisky creator who visits craft distilleries across Japan and records them in photos, maps and data. As a documentary media connecting craft distilleries with the next generation of whisky fans, I publish on Instagram, Threads, X and LINE Official Account. I keep my face private and work as an illustrated avatar.">全国のクラフト蒸留所を訪ね、写真と地図とデータで記録しているウイスキー系クリエイターです。クラフト蒸留所と次世代のウイスキーファンをつなぐ記録メディアとして、Instagram・Threads・X・LINE公式で発信しています。顔出しはせず、イラストアバターで活動しています。</p>
+    </div>
+
+    <h2 class="t2">02 AUDIENCE</h2>
+    <div class="card" style="text-align:center;padding:48px 24px;margin:24px 0">
+      <p class="eyebrow" style="margin:0 0 12px" data-ko="UNDER CONSTRUCTION 공사 중" data-en="UNDER CONSTRUCTION">UNDER CONSTRUCTION 工事中</p>
+      <p style="margin:0" data-ko="매체별 수치와 독자 속성은 현재 집계를 준비하고 있습니다. 갖춰지는 대로 게재하겠습니다." data-en="Numbers by platform and the reader profile are being prepared. They will be posted as soon as they are ready.">媒体別の数字と読者属性は、現在集計を準備しています。そろい次第、掲載します。</p>
+    </div>
+
+    <h2 class="t2">03 FIELD RECORD</h2>
+    <div class="card" style="text-align:center;padding:48px 24px;margin:24px 0">
+      <p class="eyebrow" style="margin:0 0 12px" data-ko="COMING SOON 준비 중" data-en="COMING SOON">COMING SOON 準備中</p>
+      <p style="margin:0" data-ko="방문 수와 자격은 현재 준비하고 있습니다." data-en="Visit counts and qualifications are being prepared.">訪問数と資格は、現在準備しています。</p>
+    </div>
+
+    <h2 class="t2">04 WORKS</h2>
+    <div class="card">
+      <p data-ko="실적·사례는 현재 준비하고 있습니다." data-en="Results and case studies are being prepared.">実績・事例は、現在準備しています。</p>
+      <p class="note" data-ko="의뢰 실적이 없는 동안은 자체 기획 게시물·기사를 게재합니다. 의뢰처 게재는 허가를 받은 경우에만 합니다." data-en="Until I have client work, I will show self-initiated posts and articles. Clients are named only with their permission.">案件実績がない間は、自主企画の投稿・記事を掲載します。相手先の掲載は許可を得た場合のみです。</p>
+    </div>
+
+    <h2 class="t2">05 MENU</h2>
+    <div class="card">
+      <ul class="check">
+        <li data-ko="Instagram 피드 게시물·릴스·스토리" data-en="Instagram feed posts, Reels and Stories">Instagram フィード投稿・リール・ストーリーズ</li><li data-ko="Threads 게시물" data-en="Threads posts">Threads 投稿</li><li data-ko="기사 게재(취재 기사·방문기)" data-en="Articles (features and visit reports)">記事掲載(取材記事・訪問記)</li><li data-ko="이벤트 홍보·방문 리포트" data-en="Event promotion and attendance reports">イベント告知・来場レポート</li><li data-ko="증류소 취재·방문 리포트" data-en="Distillery visit and coverage reports">蒸留所取材・訪問レポート</li><li data-ko="제품 제공·리뷰" data-en="Product provision and reviews">商品提供・レビュー</li>
+      </ul>
+      <p class="note" data-ko="요금은 내용·시기·매체·2차 이용 범위에 따라 개별 견적을 드립니다. 예산도 편하게 상담해 주세요. 교통비·숙박비는 실비입니다." data-en="Quotes are provided individually based on the content, timing, platform and scope of secondary use. Feel free to share your budget. Travel and accommodation are charged at cost.">料金は、内容・時期・媒体・二次利用の範囲に応じて、個別にお見積もりします。ご予算もお気軽にご相談ください。交通費・宿泊費は実費です。</p>
+    </div>
+
+    <h2 class="t2">06 POLICY</h2>
+    <div class="grid g2">
+      <div class="card">
+        <h3 data-ko="PR 표기" data-en="PR disclosure">PR表記</h3>
+        <ul class="check">
+          <li data-ko="의뢰·제품 제공을 받은 게시물은 첫머리에 ‘PR’을 명시하고, 각 매체의 제휴 표시 기능도 사용합니다" data-en="Posts made on request or with provided products start with “PR”, and I also use each platform’s paid-partnership label">ご依頼・商品提供を受けた投稿は、冒頭に「PR」と明示し、各媒体のタイアップ表示機能も使用します</li><li data-ko="감상은 제 말로 쓰고, 사실은 출처를 확인한 후 게재합니다. 내용의 사전 확인은 사실 오류 점검을 목적으로 합니다" data-en="Impressions are written in my own words, and facts are published after checking sources. Pre-publication review is for correcting factual errors only">感想は自分の言葉で書き、事実は出典を確認して掲載します。内容の事前確認は事実誤認のチェックを目的とします</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3 data-ko="음주에 대한 배려" data-en="Responsible drinking">飲酒への配慮</h3>
+        <ul class="check">
+          <li data-ko="20세 미만을 겨냥한 표현은 하지 않으며, 각 게시물에 ‘술은 20세가 된 후에’ 등의 주의 문구를 넣습니다" data-en="No content aimed at people under 20, and each post carries a notice such as “Drink only when you are of legal age”">20歳未満の方に向けた表現は行わず、各投稿に「お酒は20歳になってから」等の注意表示を入れます</li><li data-ko="Instagram 제휴 게시물에는 연령 제한을 설정합니다" data-en="Age restrictions are applied to Instagram paid-partnership posts">Instagramのタイアップ投稿には年齢制限を設定します</li><li data-ko="음주 강요·과음·원샷을 연상시키는 표현이나 되팔기(리셀)·투기를 부추기는 게시물은 하지 않습니다. ‘건강에 좋다’ 등 효능을 단정하는 표현도 하지 않습니다" data-en="No content that suggests pressuring others to drink, heavy drinking or chugging, no posts that encourage reselling or speculation, and no claims that whisky is good for health or has other effects">飲酒の強要・多量飲酒・一気飲みを連想させる表現や、転売・投機をあおる投稿はしません。「健康によい」など、効能を断定する表現もしません</li>
+        </ul>
+      </div>
+    </div>
+
+    <h2 class="t2">07 CONTACT</h2>
+    <div class="card">
+      <p data-ko="PR·취재·이벤트 협력 문의는 <a href=&quot;index.html#contact&quot;>HP의 문의</a>를 이용해 주세요." data-en="For PR, press and event collaboration inquiries, please use the <a href=&quot;index.html#contact&quot;>contact section</a> of this site.">PR・取材・イベント協力のご相談は、<a href="index.html#contact">HPのお問い合わせ</a>からお願いします。</p>
+      <p data-ko="이메일: <a href=&quot;mailto:joryuza@gmail.com&quot;>joryuza@gmail.com</a>" data-en="Email: <a href=&quot;mailto:joryuza@gmail.com&quot;>joryuza@gmail.com</a>">メール:<a href="mailto:joryuza@gmail.com">joryuza@gmail.com</a></p>
+      <p data-ko="SNS: <a href=&quot;https://www.instagram.com/joryuza/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;>Instagram</a>·<a href=&quot;https://x.com/JORYUZA&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;>X</a>" data-en="Social: <a href=&quot;https://www.instagram.com/joryuza/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;>Instagram</a>, <a href=&quot;https://x.com/JORYUZA&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;>X</a>">SNS:<a href="https://www.instagram.com/joryuza/" target="_blank" rel="noopener">Instagram</a>・<a href="https://x.com/JORYUZA" target="_blank" rel="noopener">X</a></p>
+    </div>
+    <p style="margin-top:28px"><a data-ko="HP 첫 화면으로 돌아가기" data-en="Back to the home page" href="index.html">HPのトップへ戻る</a></p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="age" data-ko="술은 20세가 된 후에. 일본에서는 20세 미만의 음주가 법률로 금지되어 있습니다. 음주운전은 절대 하지 마세요." data-en="Drink only when you are of legal age. Drinking under 20 is prohibited by law in Japan. Never drink and drive.">お酒は20歳になってから。20歳未満の飲酒は法律で禁止されています。飲酒運転は絶対にやめましょう。</div>
+    <div class="fcols"><div><h4 data-ko="GENRES" data-en="GENRES">GENRES</h4><a href="index.html#genres" data-ko="증류소 방문기" data-en="Distillery visits">蒸留所訪問記</a><a href="index.html#genres" data-ko="비교 시음·리뷰" data-en="Tastings & reviews">飲み比べ・レビュー</a><a href="index.html#genres" data-ko="뉴스·신착 정보" data-en="News">ニュース・新着情報</a><a href="index.html#genres" data-ko="처음 위스키" data-en="Whisky basics">はじめてのウイスキー</a></div><div><h4 data-ko="증류좌" data-en="JORYUZA">蒸留座</h4><a href="index.html" data-ko="홈" data-en="Home">ホーム</a><a href="index.html#about" data-ko="증류좌 소개" data-en="About">蒸留座について</a><a href="members.html" data-ko="좌원 소개" data-en="Members">座員紹介</a><a href="distilleries.html" data-ko="방문한 증류소" data-en="Distilleries visited">訪問した蒸留所</a></div><div><h4 data-ko="기업 담당자분께" data-en="For business">企業の方へ</h4><a href="mediakit.html" data-ko="미디어 키트" data-en="Media kit">メディアキット</a><a href="index.html#menu" data-ko="메뉴와 요금" data-en="Menu & pricing">メニューと料金</a><a href="index.html#policy" data-ko="PR 표기와 광고 게재" data-en="PR disclosure & advertising">PR表記と広告掲載について</a><a href="index.html#contact" data-ko="문의" data-en="Contact">お問い合わせ</a></div><div><h4 data-ko="SNS·약관" data-en="Social & policy">SNS・規約</h4><a href="https://www.instagram.com/joryuza/" target="_blank" rel="noopener">Instagram</a><a href="https://x.com/JORYUZA" target="_blank" rel="noopener">X</a><a href="privacy.html" data-ko="개인정보 처리방침" data-en="Privacy policy">プライバシーポリシー</a></div></div>
+    <p data-ko="© 2026 증류좌 / 본 사이트의 사진·글의 무단 전재 및 이용을 금합니다." data-en="© 2026 JORYUZA / Unauthorized reproduction or use of photos and text on this site is prohibited.">© 2026 蒸留座 / 当サイトの写真・文章の無断転載・利用を禁じます。</p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
