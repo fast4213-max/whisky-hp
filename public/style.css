@@ -198,3 +198,6 @@ body.menu-open .menu-btn span:nth-child(3){top:19px;transform:rotate(-45deg)}
 .chip.pr{background:linear-gradient(135deg,#e8c06a,#b8862b)}
 .hash{color:var(--muted);font-size:13px;margin-left:6px}
 .prline{margin:0 0 8px;font-size:13px;color:var(--muted)}
+
+.logo-img{height:30px;width:auto;display:block}
+.hero-logo img{width:clamp(220px,30vw,360px)}
