@@ -34,6 +34,8 @@ nav a:hover{color:var(--amber)}
 .eyebrow{font-family:var(--display);letter-spacing:.3em;color:var(--amber);font-size:15px;margin:0 0 18px}
 .big{font-family:var(--display);font-size:clamp(56px,10vw,128px);line-height:.92;letter-spacing:.02em;margin:0 0 6px;font-weight:400}
 .big span{display:block}
+.hero-logo{margin:0 0 18px;line-height:0}
+.hero-logo img{width:clamp(240px,32vw,400px);height:auto;display:block}
 .big .outline{color:transparent;-webkit-text-stroke:1.5px var(--amber)}
 .catch{font-size:clamp(15px,2vw,19px);font-weight:700;margin:26px 0 12px}
 .lead{color:var(--muted);margin:0 0 32px;max-width:520px}
