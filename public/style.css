@@ -175,6 +175,7 @@ nav .lang{margin-left:14px}
 .fcols h4{font-family:var(--display);font-weight:400;letter-spacing:.14em;color:var(--amber);margin:0 0 10px;font-size:16px}
 .fcols a{display:block;margin:0 0 8px;color:var(--cream);text-decoration:none;font-size:13px}
 .fcols a:hover{color:var(--amber)}
+.fcols span{display:block;margin:0 0 8px;color:var(--muted);font-size:13px}
 #business .btn.ghost{margin-left:10px}
 @media(max-width:760px){#business .btn.ghost{margin:12px 0 0}}
 
