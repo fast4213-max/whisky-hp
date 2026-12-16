@@ -206,3 +206,10 @@ body.menu-open .menu-btn span:nth-child(3){top:19px;transform:rotate(-45deg)}
 .nb{display:inline-block}
 
 .h2-brush{display:block;height:clamp(64px,9vw,104px);width:auto;max-width:100%;margin:2px 0 4px -6px}
+.h2-multi{display:flex;align-items:center;flex-wrap:wrap;gap:6px 18px}
+.h2-multi .h2-brush{margin:2px 0}
+.lat-top{display:flex;gap:40px;align-items:flex-end;justify-content:space-between}
+.lat-note{max-width:540px;font-size:13px;line-height:1.85;color:var(--muted);padding-bottom:8px}
+.lat-note p{margin:0 0 8px}
+@media(max-width:860px){.lat-top{display:block}.lat-note{max-width:none;margin-top:14px}}
+.h2-about{height:clamp(52px,7vw,84px)}
