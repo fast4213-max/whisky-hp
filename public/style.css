@@ -206,7 +206,7 @@ body.menu-open .menu-btn span:nth-child(3){top:19px;transform:rotate(-45deg)}
 .nb{display:inline-block}
 
 .h2-brush{display:block;height:clamp(64px,9vw,104px);width:auto;max-width:100%;margin:2px 0 4px -6px}
-.h2-multi{display:flex;align-items:center;flex-wrap:wrap;gap:6px 18px}
+.h2-multi{display:flex;align-items:flex-end;flex-wrap:wrap;gap:6px 18px}
 .h2-multi .h2-brush{margin:2px 0}
 .h2-about{height:clamp(52px,7vw,84px)}
 .h2-wrap{position:relative;display:inline-block;max-width:100%}
@@ -214,5 +214,5 @@ body.menu-open .menu-btn span:nth-child(3){top:19px;transform:rotate(-45deg)}
 .card.welcome p{margin:0 0 12px;font-size:15px;line-height:1.9}
 .card.welcome p:last-child{margin:0}
 #about .h2-multi+.grid{margin-top:26px}
-.h2-about+.h2-about{height:clamp(42px,5.6vw,67px)}
+.h2-about+.h2-about{height:clamp(29px,3.92vw,47px)}
 .h2-small i{background:#f1e9d2}
