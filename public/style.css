@@ -204,3 +204,5 @@ body.menu-open .menu-btn span:nth-child(3){top:19px;transform:rotate(-45deg)}
 .hero-logo img{width:clamp(220px,30vw,360px)}
 
 .nb{display:inline-block}
+
+.h2-brush{display:block;height:clamp(64px,9vw,104px);width:auto;max-width:100%;margin:2px 0 4px -6px}
