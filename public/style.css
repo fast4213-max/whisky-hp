@@ -220,3 +220,10 @@ body.menu-open .menu-btn span:nth-child(3){top:19px;transform:rotate(-45deg)}
 .h2-staff .h2-staff-en{display:block;height:auto;width:calc(clamp(64px,9vw,104px) * 1.855);margin:2px 0}
 .h2-staff .h2-staff-solo{height:auto;width:min(440px,100%)}
 .h2-staff{margin-bottom:24px}
+
+/* 後見人セクション */
+.h2-guardian{margin-top:72px}
+.guardians{grid-template-columns:repeat(auto-fill,minmax(290px,1fr))}
+.ig-link{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--amber);color:var(--amber);text-decoration:none;padding:7px 14px;font-size:13px;letter-spacing:.04em;word-break:break-all;transition:background .2s,color .2s}
+.ig-link:hover{background:var(--amber);color:#1a1005}
+.ig-link svg{flex:none}
