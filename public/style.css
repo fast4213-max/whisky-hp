@@ -138,7 +138,7 @@ h2.t2::after{display:none}
 .legal .card{margin-bottom:6px}
 .legal .card p{margin:0}
 .flinks a{margin-right:20px}
-nav a[href^="distilleries"],nav a[href^="mediakit"],nav a[href^="privacy"],nav a[href="index.html"]{margin-left:16px}
+nav a[href^="distilleries"],nav a[href^="/mediakit"],nav a[href^="/privacy"],nav a[href="/"]{margin-left:16px}
 
 /* 印刷(メディアキットをPDFで保存するとき) */
 @media print{
