@@ -1,20 +1,19 @@
-// 共通スクリプト:言語切り替え(日/韓/英)と年齢確認ゲート。全ページで読み込む
+// 共通スクリプト:言語切り替え(日/英)と年齢確認ゲート。全ページで読み込む
 (function(){
-  var els=document.querySelectorAll('[data-ko]');
+  var els=document.querySelectorAll('[data-en]');
   els.forEach(function(e){e.setAttribute('data-ja',e.innerHTML);});
   var root=document.documentElement;
   var descEl=document.querySelector('meta[name="description"]');
   var meta={
     ja:{title:document.title,desc:descEl?descEl.content:''},
-    ko:{title:root.getAttribute('data-title-ko')||document.title,desc:root.getAttribute('data-desc-ko')||''},
     en:{title:root.getAttribute('data-title-en')||document.title,desc:root.getAttribute('data-desc-en')||''}
   };
   function setLang(l){
-    els.forEach(function(e){e.innerHTML=e.getAttribute(l==='ko'?'data-ko':l==='en'?'data-en':'data-ja');});
+    els.forEach(function(e){e.innerHTML=e.getAttribute(l==='en'?'data-en':'data-ja');});
     root.lang=l;
-    document.querySelectorAll('img[data-ko-alt]').forEach(function(i){
+    document.querySelectorAll('img[data-en-alt]').forEach(function(i){
       if(!i.hasAttribute('data-ja-alt'))i.setAttribute('data-ja-alt',i.alt);
-      i.alt=i.getAttribute(l==='ko'?'data-ko-alt':l==='en'?'data-en-alt':'data-ja-alt');
+      i.alt=i.getAttribute(l==='en'?'data-en-alt':'data-ja-alt');
     });
     document.title=meta[l].title;
     if(descEl)descEl.content=meta[l].desc;
@@ -25,7 +24,7 @@
     b.addEventListener('click',function(){setLang(b.getAttribute('data-lang'));});
   });
   var saved=null;try{saved=localStorage.getItem('lang');}catch(x){}
-  if(saved==='ko'||saved==='en')setLang(saved);
+  if(saved==='en')setLang(saved);
 
   // スマホ用メニュー(ハンバーガー)
   var mb=document.querySelector('.menu-btn');

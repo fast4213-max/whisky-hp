@@ -104,7 +104,6 @@ footer a{color:var(--amber)}
 .lang button{background:none;border:0;color:var(--muted);font:inherit;font-size:12px;padding:5px 12px;cursor:pointer;letter-spacing:.06em}
 .lang button.on{background:var(--amber);color:#1a1005;font-weight:700}
 .lang-m{display:none;margin-left:0}
-html[lang="ko"] body{font-family:"Noto Sans KR","Noto Sans JP","Malgun Gothic",sans-serif;word-break:keep-all}
 @media(max-width:760px){.lang-m{display:inline-flex}}
 html[lang="en"] body{font-family:"Noto Sans JP","Helvetica Neue",Arial,sans-serif}
 
