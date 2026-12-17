@@ -219,3 +219,4 @@ body.menu-open .menu-btn span:nth-child(3){top:19px;transform:rotate(-45deg)}
 .h2-staff .h2-staff-ja{height:clamp(64px,9vw,104px);width:auto}
 .h2-staff .h2-staff-en{display:block;height:auto;width:calc(clamp(64px,9vw,104px) * 1.2365);margin:2px 0}
 .h2-staff .h2-staff-solo{height:auto;width:min(440px,100%)}
+.h2-staff{margin-bottom:24px}
