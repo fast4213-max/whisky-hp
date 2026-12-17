@@ -217,8 +217,8 @@ body.menu-open .menu-btn span:nth-child(3){top:19px;transform:rotate(-45deg)}
 .h2-small i{background:#f1e9d2}
 /* 座員ページ見出し(筆文字:運営陣 + Executive Staff を半分の大きさで下寄せ) */
 .h2-staff .h2-staff-ja{height:clamp(64px,9vw,104px);width:auto}
-.h2-staff .h2-staff-en{display:block;height:auto;width:calc(clamp(64px,9vw,104px) * 1.855);margin:2px 0}
-.h2-staff .h2-staff-solo{height:auto;width:min(440px,100%)}
+.h2-staff .h2-staff-en{display:block;height:clamp(26px,3.4vw,40px);width:auto;max-width:none;margin:2px 0}
+.h2-staff .h2-staff-solo{height:clamp(64px,9vw,104px);width:auto;max-width:100%}
 .h2-staff{margin-bottom:24px}
 
 /* 後見人セクション */
