@@ -109,7 +109,7 @@ html[lang="en"] body{font-family:"Noto Sans JP","Helvetica Neue",Arial,sans-seri
 
 /* アバター画像 */
 .avatar-frame{position:relative;width:100%;max-width:440px;margin:0 auto;border:1px solid var(--amber);padding:8px;background:var(--panel);box-shadow:0 0 0 10px rgba(240,160,48,.06),0 0 80px rgba(240,160,48,.35);transform:rotate(1.5deg)}
-.avatar-frame img{display:block;width:100%;height:auto}
+.avatar-frame img,.avatar-frame video{display:block;width:100%;height:auto}
 @media(max-width:760px){.avatar-frame{max-width:320px;order:-1;transform:none}}
 
 /* 年齢確認ゲート */
