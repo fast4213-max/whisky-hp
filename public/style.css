@@ -271,3 +271,11 @@ body.menu-open .menu-btn span:nth-child(3){top:19px;transform:rotate(-45deg)}
 .pcard .pc-tag{font-size:11px;letter-spacing:.12em;color:var(--amber);border:1px solid var(--amber);padding:1px 8px}
 .pcard h3{margin:0 0 8px;font-size:18px;line-height:1.5}
 .pcard .pc-sum{margin:0;font-size:14px;color:var(--muted);line-height:1.8}
+
+/* 記事一覧・新着カード(12/22) */
+.gchips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px}
+.gchips a{font-size:13px;padding:5px 14px;border:1px solid var(--line);color:var(--muted);text-decoration:none}
+.gchips a.on{border-color:var(--amber);color:var(--amber)}
+.aempty{color:var(--muted);padding:28px 0;text-align:center}
+a.card.genre{display:block;color:inherit;text-decoration:none}
+@media(max-width:560px){.pcards{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.pcard .pc-body{padding:10px 10px 14px}.pcard .pc-meta{font-size:11px;gap:6px}.pcard .pc-tag{letter-spacing:.04em;padding:1px 5px}.pcard h3{font-size:14px}.pcard .pc-sum{font-size:12px}}

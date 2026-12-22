@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ja" data-title-en="All articles|JORYUZA" data-desc-en="All articles from JORYUZA. Browse by genre.">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-0YV69SR809"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-0YV69SR809');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>記事一覧|蒸留座</title>
+<meta name="description" content="蒸留座の記事一覧です。蒸留記、イベントログ、ニュース・新着情報のジャンルから探せます。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="蒸留座 JORYUZA">
+<meta property="og:title" content="記事一覧|蒸留座">
+<meta property="og:description" content="蒸留座の記事一覧です。蒸留記、イベントログ、ニュース・新着情報のジャンルから探せます。">
+<meta property="og:url" content="https://joryuza.com/articles/">
+<link rel="canonical" href="https://joryuza.com/articles/">
+<meta property="og:image" content="https://joryuza.com/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Noto+Sans+JP:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="twitter:image" content="https://joryuza.com/og.jpg">
+</head>
+<body>
+
+<!-- 年齢確認ゲート:初回訪問時に表示。「はい」を押すと、そのブラウザでは次回から出ない -->
+<div id="age-gate" class="age-gate" role="dialog" aria-modal="true" aria-labelledby="age-title" hidden>
+  <div class="age-box">
+    <p class="age-eyebrow">AGE CHECK</p>
+    <h2 id="age-title" class="age-title" data-en="Are you 20 or older?">20歳以上ですか?</h2>
+    <p class="age-text" data-en="This site covers whisky and is intended for adults aged 20 and over. Drinking under 20 is prohibited by law in Japan.">このサイトはウイスキーに関する情報を扱う、20歳以上の方向けのサイトです。20歳未満の飲酒は法律で禁止されています。</p>
+    <div class="age-actions">
+      <button type="button" id="age-yes" class="btn" data-en="Yes, I am 20 or older">はい、20歳以上です</button>
+      <button type="button" id="age-no" class="btn ghost" data-en="No">いいえ</button>
+    </div>
+    <p id="age-denied" class="age-denied" data-en="This site is not available to visitors under 20. Drink only when you are of legal age." hidden>20歳未満の方は、このサイトをご覧いただけません。お酒は20歳になってから。</p>
+    <div class="age-lang"><span class="lang" role="group" aria-label="Language"><button type="button" data-lang="ja" class="on">日本語</button><button type="button" data-lang="en">EN</button></span></div>
+  </div>
+</div>
+
+
+<div class="age-bar" data-en="Drink only when you are of legal age. Drinking under 20 is prohibited by law in Japan. Never drink and drive.">お酒は20歳になってから。20歳未満の飲酒は法律で禁止されています。飲酒運転は絶対にやめましょう。</div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="logo" href="/"><span class="nm"><img class="logo-img" src="/logo-mark.png" alt="蒸留座 JORYUZA" width="1130" height="240"></span></a>
+    <nav>
+      <a href="/#latest" data-en="Latest">新着記事</a>
+      <a href="/#genres" data-en="Genres">ジャンル</a>
+      <a href="/members" data-en="Members">蒸留座員</a>
+      <a href="/#business" data-en="For business">企業の方へ</a>
+      <a href="/#contact" data-en="Contact">お問い合わせ</a>
+      <span class="lang" role="group" aria-label="Language"><button type="button" data-lang="ja" class="on">日本語</button><button type="button" data-lang="en">EN</button></span>
+    </nav>
+    <span class="lang lang-m" role="group" aria-label="Language"><button type="button" data-lang="ja" class="on">日本語</button><button type="button" data-lang="en">EN</button></span>
+    <button type="button" class="menu-btn" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="top" class="subpage">
+<section>
+  <div class="wrap">
+    <h2 data-en="All articles">記事一覧</h2>
+    <p class="sub" data-en="Find articles by genre">ジャンルで絞って記事を探せます</p>
+    <div class="gchips" id="gchips"><a href="/articles/" data-g="all" data-en="All">すべて</a><a href="/articles/?genre=distillery" data-g="distillery" data-en="Distillery log">蒸留記</a><a href="/articles/?genre=event" data-g="event" data-en="Event log">イベントログ</a><a href="/articles/?genre=news" data-g="news" data-en="News">ニュース・新着情報</a></div>
+    <div class="pcards" id="plist">
+      <a class="card pcard" data-genre="news" href="/articles/first-post">
+        <img src="https://img.joryuza.com/articles/first-post/thumb.webp" alt="Welcome to 蒸留座(蒸留座の紋章)" data-en-alt="Welcome to JORYUZA (the JORYUZA emblem)" width="1280" height="720" loading="lazy">
+        <div class="pc-body">
+          <p class="pc-meta"><span class="pc-tag" data-en="News">ニュース・新着情報</span><span>2026.12.22</span></p>
+          <h3 data-en="Welcome to JORYUZA!">ようこそ蒸留座へ！</h3>
+          <p class="pc-sum" data-en="For anyone wondering “what on earth is JORYUZA?”<br>Click or tap here!!">「蒸留座ってなんやねん」と思った方<br>こちらをクリックorタップ！！</p>
+        </div>
+      </a>
+    </div>
+    <p class="aempty" id="aempty" data-en="Articles in this genre are coming soon." hidden>このジャンルの記事は準備中です。</p>
+  </div>
+</section>
+</main>
+<script>
+(function(){
+  var g=new URLSearchParams(location.search).get('genre')||'all';
+  document.querySelectorAll('#gchips a').forEach(function(a){a.classList.toggle('on',a.getAttribute('data-g')===g);});
+  var n=0;document.querySelectorAll('#plist .pcard').forEach(function(c){var ok=g==='all'||c.getAttribute('data-genre')===g;c.style.display=ok?'':'none';if(ok)n++;});
+  document.getElementById('aempty').hidden=n>0;
+})();
+</script>
+
+<footer>
+  <div class="wrap">
+    <div class="age" data-en="Drink only when you are of legal age. Drinking under 20 is prohibited by law in Japan. Never drink and drive.">お酒は20歳になってから。20歳未満の飲酒は法律で禁止されています。飲酒運転は絶対にやめましょう。</div>
+    <div class="fcols"><!-- 記事が出るまで非表示(12/15): <div><h4 data-en="GENRES">GENRES</h4><span data-en="Distillery log">蒸留記</span><span data-en="Event log">イベントログ</span><span data-en="News">ニュース・新着情報</span></div> --><div><h4 data-en="JORYUZA">蒸留座</h4><a href="/" data-en="Home">ホーム</a><a href="/#about" data-en="About">蒸留座について</a><a href="/members" data-en="Members">蒸留座員</a></div><div><h4 data-en="For business">企業の方へ</h4><a href="/mediakit" data-en="Media kit">メディアキット</a><a href="/#policy" data-en="PR disclosure & advertising">PR表記と広告掲載について</a><a href="/#contact" data-en="Contact">お問い合わせ</a></div><div><h4 data-en="Social & policy">SNS・規約</h4><a href="https://www.instagram.com/joryuza/" target="_blank" rel="noopener">Instagram</a><a href="https://www.threads.com/@joryuza" target="_blank" rel="noopener">Threads</a><a href="https://x.com/JORYUZA" target="_blank" rel="noopener">X</a><a href="https://line.me/R/ti/p/@569gciiz" target="_blank" rel="noopener" data-en="LINE Official Account">LINE公式アカウント</a><a href="/privacy" data-en="Privacy policy">プライバシーポリシー</a></div></div>
+    <p data-en="© 2026 JORYUZA / Unauthorized reproduction or use of photos and text on this site is prohibited.">© 2026 蒸留座 / 当サイトの写真・文章の無断転載・利用を禁じます。</p>
+  </div>
+</footer>
+
+<script src="/app.js"></script>
+</body>
+</html>
