@@ -117,7 +117,9 @@ html[lang="en"] body{font-family:"Noto Sans JP","Helvetica Neue",Arial,sans-seri
   background:radial-gradient(60% 60% at 70% 30%,rgba(240,160,48,.25),transparent 70%),rgba(6,10,8,.97)}
 .age-gate[hidden]{display:none}
 .age-box{max-width:520px;width:100%;text-align:center;border:1px solid var(--amber);background:var(--panel);padding:36px 28px;box-shadow:0 0 80px rgba(240,160,48,.25)}
-.age-lang{margin-top:22px}
+.age-box{display:flex;flex-direction:column}
+.age-lang{order:-1;margin-bottom:22px}
+.age-lang .lang button{font-size:15px;padding:10px 22px;min-width:120px}
 .age-lang .lang{margin-left:0}
 .age-eyebrow{font-family:var(--display);letter-spacing:.3em;color:var(--amber);margin:0}
 .age-title{font-size:clamp(30px,6vw,44px);margin:6px 0 12px}
